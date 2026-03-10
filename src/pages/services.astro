@@ -1,0 +1,202 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import GetStarted from '../components/GetStarted.astro';
+
+const services = [
+  {
+    id: 'ac-installation',
+    name: 'Air Conditioning Installation',
+    tagline: 'High-efficiency AC systems built for Arizona heat.',
+    img: '/images/service01.jpg',
+    desc: 'Our technicians install modern central air conditioning systems using high-efficiency equipment suitable for Arizona\'s climate. Each installation includes system sizing calculations, ductwork evaluation, and post-installation performance testing to ensure reliable cooling throughout the property.',
+    problems: ['Old AC system cannot keep up with summer heat', 'Uneven cooling between rooms', 'High electricity bills from outdated units'],
+    benefits: ['Lower cooling costs with efficient equipment', 'Consistent cooling across the entire property', 'Manufacturer-backed installation warranties'],
+    iconPath: 'M12 3v1m0 16v1M3 12h1m16 0h1M5.636 5.636l.707.707M17.657 17.657l.707.707M5.636 18.364l.707-.707M17.657 6.343l.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z',
+  },
+  {
+    id: 'ac-repair',
+    name: 'Air Conditioning Repair',
+    tagline: 'Fast diagnostics and same-day repairs.',
+    img: '/images/service02.jpg',
+    desc: 'Our HVAC technicians diagnose and repair air conditioning problems using professional diagnostic tools and manufacturer-approved parts. Services include refrigerant leak detection, electrical component replacement, airflow troubleshooting, and system performance checks.',
+    problems: ['AC blowing warm air', 'System not turning on', 'Loud noises or frequent cycling'],
+    benefits: ['Rapid diagnosis and effective repairs', 'Prevents larger system failures', 'Extends system lifespan'],
+    iconPath: 'M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065zM15 12a3 3 0 11-6 0 3 3 0 016 0z',
+  },
+  {
+    id: 'hvac-maintenance',
+    name: 'HVAC Maintenance Plans',
+    tagline: 'Preventive care for year-round performance.',
+    img: '/images/service03.jpg',
+    desc: 'Maintenance plans include scheduled inspections, system cleaning, performance testing, and filter replacement. Regular maintenance helps maintain system efficiency, improves indoor comfort, and reduces the risk of unexpected equipment failure.',
+    problems: ['Unexpected HVAC breakdowns', 'Declining cooling performance', 'Higher energy consumption'],
+    benefits: ['Fewer emergency repairs', 'Longer system lifespan', 'Improved comfort and efficiency'],
+    iconPath: 'M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4',
+  },
+  {
+    id: 'ductwork',
+    name: 'Ductwork Inspection & Sealing',
+    tagline: 'Better airflow. Lower energy bills.',
+    img: '/images/service04.jpg',
+    desc: 'Our technicians inspect duct systems for leaks, poor insulation, and airflow restrictions. Using professional sealing techniques and airflow testing, we improve system efficiency and balance air distribution throughout the property.',
+    problems: ['Rooms that are too hot or too cold', 'Excess dust in the home', 'Higher than expected energy bills'],
+    benefits: ['Balanced airflow between rooms', 'Lower energy consumption', 'Improved indoor comfort'],
+    iconPath: 'M4 6h16M4 10h16M4 14h16M4 18h7',
+  },
+  {
+    id: 'furnace',
+    name: 'Furnace Installation & Replacement',
+    tagline: 'Reliable heating for cooler desert months.',
+    img: '/images/service05.jpg',
+    desc: 'We install high-efficiency furnaces designed for reliable heating during cooler desert months. Installations include safety checks, combustion testing, thermostat integration, and proper duct system connection.',
+    problems: ['Old furnace not heating efficiently', 'Frequent ignition or pilot issues', 'Increasing winter heating costs'],
+    benefits: ['Reliable heating during cooler seasons', 'Lower operating costs', 'Safe and compliant installation'],
+    iconPath: 'M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z',
+  },
+  {
+    id: 'smart-thermostat',
+    name: 'Smart Thermostat Installation',
+    tagline: 'Automated control and real energy savings.',
+    img: '/images/service06.jpg',
+    desc: 'Our technicians install and configure smart thermostats such as Nest and Ecobee. The service includes system compatibility checks, wiring installation, Wi-Fi configuration, and guidance on using energy-saving scheduling features.',
+    problems: ['Outdated manual thermostat', 'Difficulty programming temperature schedules', 'Lack of remote temperature control'],
+    benefits: ['Improved comfort through automated scheduling', 'Reduced energy consumption', 'Remote access via mobile apps'],
+    iconPath: 'M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17H3a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v10a2 2 0 01-2 2h-2',
+  },
+];
+---
+<MainLayout title="HVAC Services | Summit Climate Solutions Mesa, AZ" description="AC installation, repair, maintenance, ductwork, furnace, and smart thermostat services in Mesa, Gilbert, Chandler, and Tempe, AZ.">
+
+  <!-- PAGE HERO -->
+  <section class="hero-bg py-20 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div class="hidden lg:block">
+        <img src="/images/hero02.jpg" alt="HVAC technician servicing an air conditioning unit" class="rounded-2xl shadow-xl object-cover w-full max-h-96" />
+      </div>
+      <div>
+        <h1 class="text-5xl font-heading font-bold text-brand-navydark leading-tight mb-4">Our<br/><span class="text-brand-navy">Services</span></h1>
+        <p class="text-gray-500 font-body mb-6">Professional HVAC services for residential and commercial properties across Mesa and surrounding communities.</p>
+        <a href="/contact" class="btn-orange mr-3">Request Service</a>
+        <a href="tel:+14809352176" class="inline-flex items-center gap-2 text-brand-navy font-semibold font-body text-sm mt-3">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+          (480) 935-2176
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT WE DO split section -->
+  <section class="py-0 bg-white overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-0 rounded-2xl overflow-hidden shadow-lg mt-8">
+        <div class="bg-brand-orange p-10 flex flex-col justify-center">
+          <h2 class="text-3xl font-heading font-bold text-white mb-3">What <span class="font-black">We Do</span></h2>
+          <p class="text-white/85 font-body text-sm leading-relaxed">Summit Climate Solutions provides complete HVAC services for homes and businesses in Mesa and the surrounding East Valley. Our in-house licensed technicians handle every job from start to finish.</p>
+        </div>
+        <div class="bg-white p-10 flex flex-col justify-center gap-5">
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-full border-2 border-brand-orange flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-brand-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1M3 12h1m16 0h1M5.636 5.636l.707.707M17.657 17.657l.707.707M5.636 18.364l.707-.707M17.657 6.343l.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z"/></svg>
+            </div>
+            <div>
+              <h4 class="font-heading font-bold text-brand-navydark text-sm mb-1">Cooling</h4>
+              <p class="text-gray-500 font-body text-xs">AC installation, repair, and maintenance for residential and commercial properties.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-full border-2 border-brand-orange flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-brand-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/></svg>
+            </div>
+            <div>
+              <h4 class="font-heading font-bold text-brand-navydark text-sm mb-1">Heating</h4>
+              <p class="text-gray-500 font-body text-xs">Furnace installation and replacement designed for Arizona's cooler months.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-full border-2 border-brand-orange flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-brand-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 10h16M4 14h16M4 18h7"/></svg>
+            </div>
+            <div>
+              <h4 class="font-heading font-bold text-brand-navydark text-sm mb-1">Ductwork</h4>
+              <p class="text-gray-500 font-body text-xs">Duct inspection, sealing, and airflow balancing for improved efficiency.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE DETAIL SECTIONS -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="bg-brand-bglighter rounded-2xl p-8 lg:p-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {services.map(s => (
+            <a href={`#${s.id}`} class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow text-center flex flex-col items-center">
+              <div class="w-14 h-14 rounded-full border-2 border-brand-orange flex items-center justify-center mb-3">
+                <svg class="w-6 h-6 text-brand-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d={s.iconPath}/>
+                </svg>
+              </div>
+              <h3 class="font-heading font-bold text-brand-navydark text-sm mb-1">{s.name}</h3>
+              <p class="text-gray-400 text-xs font-body text-center">{s.tagline}</p>
+              <span class="mt-3 text-brand-orange text-xs font-semibold font-body uppercase tracking-wide">Learn More →</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Individual Service Sections -->
+  {services.map((s, i) => (
+    <section id={s.id} class={`py-16 scroll-mt-24 ${i % 2 === 0 ? 'bg-white' : 'bg-brand-bglighter'}`}>
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class={`grid grid-cols-1 lg:grid-cols-2 gap-12 items-center ${i % 2 !== 0 ? 'lg:flex-row-reverse' : ''}`}>
+          <div class={i % 2 !== 0 ? 'lg:order-2' : ''}>
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-full border-2 border-brand-orange flex items-center justify-center">
+                <svg class="w-5 h-5 text-brand-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d={s.iconPath}/>
+                </svg>
+              </div>
+              <span class="text-brand-orange font-body text-xs font-semibold uppercase tracking-widest">HVAC Service</span>
+            </div>
+            <h2 class="text-3xl font-heading font-bold text-brand-navydark mb-3">{s.name}</h2>
+            <p class="text-gray-500 font-body text-sm leading-relaxed mb-6">{s.desc}</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+              <div>
+                <h4 class="font-heading font-bold text-brand-navydark text-sm mb-3">Common Problems</h4>
+                <ul class="space-y-2">
+                  {s.problems.map(p => (
+                    <li class="flex items-start gap-2 text-sm text-gray-500 font-body">
+                      <span class="text-red-400 mt-0.5">✗</span>{p}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <h4 class="font-heading font-bold text-brand-navydark text-sm mb-3">Customer Benefits</h4>
+                <ul class="space-y-2">
+                  {s.benefits.map(b => (
+                    <li class="flex items-start gap-2 text-sm text-gray-500 font-body">
+                      <span class="text-green-500 mt-0.5">✓</span>{b}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+            <a href="/contact" class="btn-orange text-sm">Request Service</a>
+          </div>
+          <div class={i % 2 !== 0 ? 'lg:order-1' : ''}>
+            <img src={s.img} alt={s.name} class="rounded-2xl shadow-xl object-cover w-full h-72 lg:h-96" />
+          </div>
+        </div>
+      </div>
+    </section>
+  ))}
+
+  <!-- GET STARTED -->
+  <GetStarted />
+
+</MainLayout>

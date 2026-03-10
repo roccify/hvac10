@@ -1,0 +1,233 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import GetStarted from '../components/GetStarted.astro';
+---
+<MainLayout title="Summit Climate Solutions | HVAC Mesa, AZ" description="Licensed HVAC specialists in Mesa, AZ. AC installation, repair, maintenance and more. Serving Mesa, Gilbert, Chandler, Tempe, and Queen Creek.">
+
+  <!-- HERO -->
+  <section class="hero-bg min-h-[85vh] flex items-center relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 w-full grid grid-cols-1 lg:grid-cols-2 gap-12 items-center py-20">
+      <div class="fade-up">
+        <h1 class="text-5xl lg:text-6xl font-heading font-bold text-brand-navydark leading-tight mb-4">
+          Air &amp; <br/><span class="text-brand-navy">Heating</span><br/>Experts
+        </h1>
+        <p class="text-gray-500 font-body text-base mb-8 max-w-md leading-relaxed">
+          Licensed HVAC specialists providing prompt diagnostics, energy-efficient systems, and transparent service for Arizona homes and businesses.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="/contact" class="btn-orange">Request Service</a>
+          <a href="/services" class="btn-outline">View Services</a>
+        </div>
+      </div>
+      <div class="hidden lg:flex justify-center items-center fade-up fade-up-delay-2">
+        <img src="/images/hero01.jpg" alt="HVAC unit installed outside residential property in Mesa, AZ" class="rounded-2xl shadow-2xl object-cover w-full max-h-[480px]" />
+      </div>
+    </div>
+    <!-- Diagonal bottom -->
+    <div class="absolute bottom-0 left-0 right-0 h-16 bg-white" style="clip-path: polygon(0 100%, 100% 0, 100% 100%)"></div>
+  </section>
+
+  <!-- SERVICES GRID -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="mb-12">
+        <h2 class="section-title">HVAC Services</h2>
+        <p class="section-subtitle">Professional heating and cooling solutions designed for Arizona's climate.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <!-- AC Installation -->
+        <div class="bg-white border border-gray-100 rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col">
+          <div class="h-40 overflow-hidden rounded-t-xl">
+            <img src="/images/service01.jpg" alt="AC Installation" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" />
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <div class="w-12 h-12 rounded-full border-2 border-brand-orange flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-brand-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1M3 12h1m16 0h1M5.636 5.636l.707.707M17.657 17.657l.707.707M5.636 18.364l.707-.707M17.657 6.343l.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z"/>
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-brand-navydark text-lg mb-2">AC Installation</h3>
+            <p class="text-gray-500 font-body text-sm leading-relaxed flex-1">High-efficiency AC systems built for Arizona heat.</p>
+            <a href="/services#ac-installation" class="mt-4 text-brand-orange font-semibold font-body text-sm hover:underline uppercase tracking-wide">Learn More →</a>
+          </div>
+        </div>
+
+        <!-- AC Repair -->
+        <div class="bg-white border border-gray-100 rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col">
+          <div class="h-40 overflow-hidden rounded-t-xl">
+            <img src="/images/service02.jpg" alt="AC Repair" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" />
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <div class="w-12 h-12 rounded-full border-2 border-brand-orange flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-brand-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M11 4a1 1 0 011-1h.01a1 1 0 110 2H12a1 1 0 01-1-1zm0 16a1 1 0 011-1h.01a1 1 0 110 2H12a1 1 0 01-1-1zM4 11a1 1 0 010 2H3a1 1 0 010-2h1zm16 0a1 1 0 010 2h-1a1 1 0 010-2h1zM6.343 6.343a1 1 0 011.414 0l.007.007a1 1 0 01-1.414 1.414l-.007-.007a1 1 0 010-1.414zm10.607 10.607a1 1 0 011.414 0l.007.007a1 1 0 01-1.414 1.414l-.007-.007a1 1 0 010-1.414zM6.343 17.657a1 1 0 010-1.414l.007-.007a1 1 0 011.414 1.414l-.007.007a1 1 0 01-1.414 0zM16.95 6.343a1 1 0 010-1.414l.007-.007a1 1 0 011.414 1.414l-.007.007a1 1 0 01-1.414 0zM14 12a2 2 0 11-4 0 2 2 0 014 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-brand-navydark text-lg mb-2">AC Repair</h3>
+            <p class="text-gray-500 font-body text-sm leading-relaxed flex-1">Fast diagnostics and same-day repairs.</p>
+            <a href="/services#ac-repair" class="mt-4 text-brand-orange font-semibold font-body text-sm hover:underline uppercase tracking-wide">Learn More →</a>
+          </div>
+        </div>
+
+        <!-- HVAC Maintenance -->
+        <div class="bg-white border border-gray-100 rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col">
+          <div class="h-40 overflow-hidden rounded-t-xl">
+            <img src="/images/service03.jpg" alt="HVAC Maintenance" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" />
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <div class="w-12 h-12 rounded-full border-2 border-brand-orange flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-brand-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-brand-navydark text-lg mb-2">HVAC Maintenance Plans</h3>
+            <p class="text-gray-500 font-body text-sm leading-relaxed flex-1">Preventive care for year-round performance.</p>
+            <a href="/services#hvac-maintenance" class="mt-4 text-brand-orange font-semibold font-body text-sm hover:underline uppercase tracking-wide">Learn More →</a>
+          </div>
+        </div>
+
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
+
+        <!-- Ductwork Inspection -->
+        <div class="bg-white border border-gray-100 rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col">
+          <div class="h-40 overflow-hidden rounded-t-xl">
+            <img src="/images/service04.jpg" alt="Ductwork Inspection" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" />
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <div class="w-12 h-12 rounded-full border-2 border-brand-orange flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-brand-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 10h16M4 14h16M4 18h16"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 6V4m0 16v-2M16 6V4m0 16v-2"/>
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-brand-navydark text-lg mb-2">Ductwork Inspection &amp; Sealing</h3>
+            <p class="text-gray-500 font-body text-sm leading-relaxed flex-1">Better airflow. Lower energy bills.</p>
+            <a href="/services#ductwork-inspection" class="mt-4 text-brand-orange font-semibold font-body text-sm hover:underline uppercase tracking-wide">Learn More →</a>
+          </div>
+        </div>
+
+        <!-- Furnace Installation -->
+        <div class="bg-white border border-gray-100 rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col">
+          <div class="h-40 overflow-hidden rounded-t-xl">
+            <img src="/images/service05.jpg" alt="Furnace Installation" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" />
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <div class="w-12 h-12 rounded-full border-2 border-brand-orange flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-brand-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z"/>
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-brand-navydark text-lg mb-2">Furnace Installation &amp; Replacement</h3>
+            <p class="text-gray-500 font-body text-sm leading-relaxed flex-1">Reliable heating for cooler desert months.</p>
+            <a href="/services#furnace-installation" class="mt-4 text-brand-orange font-semibold font-body text-sm hover:underline uppercase tracking-wide">Learn More →</a>
+          </div>
+        </div>
+
+        <!-- Smart Thermostat -->
+        <div class="bg-white border border-gray-100 rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col">
+          <div class="h-40 overflow-hidden rounded-t-xl">
+            <img src="/images/service06.jpg" alt="Smart Thermostat" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" />
+          </div>
+          <div class="p-6 flex flex-col flex-1">
+            <div class="w-12 h-12 rounded-full border-2 border-brand-orange flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-brand-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                <circle cx="12" cy="12" r="2" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-brand-navydark text-lg mb-2">Smart Thermostat Installation</h3>
+            <p class="text-gray-500 font-body text-sm leading-relaxed flex-1">Automated control and real energy savings.</p>
+            <a href="/services#smart-thermostat" class="mt-4 text-brand-orange font-semibold font-body text-sm hover:underline uppercase tracking-wide">Learn More →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION & VALUES (split blue left / feature list right) -->
+  <section class="py-0 bg-white overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-0 rounded-2xl overflow-hidden shadow-xl">
+        <!-- Left: Blue box -->
+        <div class="bg-gradient-to-br from-brand-navydark to-brand-formblue p-12 flex flex-col justify-center">
+          <h2 class="text-3xl font-heading font-bold text-white mb-4">Our Mission<br/>&amp; <span class="text-brand-orangelight">Values</span></h2>
+          <p class="text-white/80 font-body text-sm leading-relaxed">Summit Climate Solutions provides reliable HVAC services for homes and businesses across Mesa. Since 2011, we have focused on energy-efficient systems designed for Arizona's extreme temperatures.</p>
+        </div>
+        <!-- Right: Feature list -->
+        <div class="bg-white p-12 flex flex-col justify-center gap-6">
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-full border-2 border-brand-orange flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-brand-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <div>
+              <h4 class="font-heading font-bold text-brand-navydark text-sm mb-1">Licensed &amp; Insured</h4>
+              <p class="font-body text-gray-500 text-xs leading-relaxed">Arizona ROC License #318204. EPA Section 608 Certified. Full general liability coverage.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-full border-2 border-brand-orange flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-brand-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div>
+              <h4 class="font-heading font-bold text-brand-navydark text-sm mb-1">Fair, Transparent Pricing</h4>
+              <p class="font-body text-gray-500 text-xs leading-relaxed">Free quotes on all services. Flat-rate service calls with no hidden fees.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-full border-2 border-brand-orange flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-brand-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <div>
+              <h4 class="font-heading font-bold text-brand-navydark text-sm mb-1">Fast &amp; Responsive</h4>
+              <p class="font-body text-gray-500 text-xs leading-relaxed">Same-day AC repair available. We respond quickly because Arizona heat waits for no one.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-full border-2 border-brand-orange flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-brand-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div>
+              <h4 class="font-heading font-bold text-brand-navydark text-sm mb-1">Satisfaction Guaranteed</h4>
+              <p class="font-body text-gray-500 text-xs leading-relaxed">In-house technicians only. No subcontractors. Consistent quality on every job.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS (orange background) -->
+  <section class="py-20 mt-16" style="background: linear-gradient(135deg, #E8914A 0%, #F0A050 100%);">
+    <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center">
+      <h2 class="text-4xl font-heading font-bold text-white mb-10">Testimonials</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {[
+          { quote: "Summit Climate installed a new AC system in our home and we couldn't be happier. The technician was professional, explained everything clearly, and the installation was clean and done on time.", name: 'David R.', location: 'Mesa, AZ', stars: '★★★★★' },
+          { quote: "Our AC broke in the middle of July. Summit Climate came out the same day and had it running again within a few hours. Fair price, honest diagnosis. These are our go-to HVAC guys.", name: 'Lisa M.', location: 'Gilbert, AZ', stars: '★★★★★' },
+          { quote: "We signed up for their maintenance plan for our commercial building. The technicians are thorough and the documentation they provide is excellent. Highly recommend for commercial properties.", name: 'Marcus T.', location: 'Chandler, AZ', stars: '★★★★★' },
+          { quote: "Had my furnace replaced last winter. The team was on time, professional, and the price was fair. They also installed a smart thermostat and walked me through the app setup. Great experience.", name: 'Sandra K.', location: 'Tempe, AZ', stars: '★★★★★' },
+        ].map(t => (
+          <div class="bg-white/15 rounded-xl p-6 text-left">
+            <p class="text-white font-body text-sm leading-relaxed mb-4 italic">"{t.quote}"</p>
+            <div class="flex items-center justify-between">
+              <div>
+                <p class="text-white font-heading font-bold text-sm">{t.name}</p>
+                <p class="text-white/70 text-xs font-body">{t.location}</p>
+              </div>
+              <span class="text-yellow-200 text-sm">{t.stars}</span>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- GET STARTED -->
+  <GetStarted />
+
+</MainLayout>
